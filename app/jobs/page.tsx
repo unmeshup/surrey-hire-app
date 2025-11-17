@@ -30,7 +30,7 @@ export default function JobsPage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
             >
-              Content coming soon. Add your job listings and search functionality here.
+               Add your job listings and search functionality here.
             </motion.p>
             <motion.div
               className="mt-8 p-8 border border-border rounded-lg bg-card"
@@ -40,7 +40,7 @@ export default function JobsPage() {
               whileHover={{ scale: 1.02 }}
             >
               <p className="text-muted-foreground">
-                 <span className="text-5xl text-red-800"> Liverpool 1-0 Real Madrid</span>
+                 <span className="text-5xl text-green-600"> COMING SOON!!!! </span>
               </p>
             </motion.div>
           </div>

@@ -30,7 +30,7 @@ export default function PricingPage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
             >
-              Content coming soon. Add your pricing plans and packages here.
+               Add your pricing plans and packages here.
             </motion.p>
             <motion.div
               className="mt-8 p-8 border border-border rounded-lg bg-card"
@@ -39,7 +39,7 @@ export default function PricingPage() {
               transition={{ duration: 0.6, delay: 0.6 }}
               whileHover={{ scale: 1.02 }}
             >
-              <p className="text-muted-foreground"> <span className="text-5xl text-red-800"> Liverpool 1-0 Real Madrid</span></p>
+              <p className="text-muted-foreground"> <span className="text-5xl text-green-600"> COMING SOON!!!!!</span></p>
             </motion.div>
           </div>
         </div>

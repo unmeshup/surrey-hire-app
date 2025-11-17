@@ -2,9 +2,10 @@
 
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { Briefcase, Bell } from "lucide-react"
+import { Bell } from 'lucide-react'
 import { ThemeToggle } from "@/components/theme-toggle"
-import { motion, useScroll, useTransform } from "framer-motion"
+import { Logo } from "@/components/logo"
+import { motion, useScroll } from "framer-motion"
 import { useState, useEffect } from "react"
 
 export function Header() {
@@ -18,16 +19,11 @@ export function Header() {
     return () => unsubscribe()
   }, [scrollY])
 
-  const headerBackground = useTransform(
-    scrollY,
-    [0, 50],
-    ["rgba(var(--background) / 0.8)", "rgba(var(--background) / 0.95)"],
-  )
-
   return (
     <motion.header
-      className="border-b border-border sticky top-0 z-50 backdrop-blur-md"
-      style={{ backgroundColor: headerBackground }}
+      className={`border-b border-border sticky top-0 z-50 backdrop-blur-md transition-all duration-300 ${
+        isScrolled ? "shadow-lg" : ""
+      }`}
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ type: "spring", stiffness: 100, damping: 20 }}
@@ -35,16 +31,16 @@ export function Header() {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center gap-8">
-            <Link href="/" className="flex items-center gap-2">
+            <Link href="/" className="flex items-center gap-3">
               <motion.div
-                className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center"
-                whileHover={{ rotate: 360, scale: 1.1 }}
-                transition={{ duration: 0.5 }}
+                whileHover={{ rotate: 360 }}
+                transition={{ duration: 0.6, ease: "easeInOut" }}
               >
-                <Briefcase className="w-5 h-5 text-primary-foreground" />
+                <Logo className="w-10 h-10" />
               </motion.div>
+              {/* </CHANGE> */}
               <motion.span
-                className="text-xl font-bold text-foreground"
+                className="text-xl font-bold text-foreground bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent"
                 whileHover={{ scale: 1.05 }}
                 transition={{ type: "spring", stiffness: 400 }}
               >
@@ -104,11 +100,10 @@ export function Header() {
               </Button>
             </motion.div>
             <motion.div
-              whileHover={{ scale: 1.05 }}
+              whileHover={{ scale: 1.05, boxShadow: "0 8px 16px rgba(34, 197, 94, 0.2)" }}
               whileTap={{ scale: 0.95 }}
-              animate={isScrolled ? { boxShadow: "0 4px 12px rgba(59, 130, 246, 0.3)" } : {}}
             >
-              <Button>Post A Job</Button>
+              <Button className="shadow-md">Post A Job</Button>
             </motion.div>
           </div>
         </div>

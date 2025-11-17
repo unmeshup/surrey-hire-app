@@ -1,14 +1,13 @@
-"use client";
- 
-import { motion } from "framer-motion";
-import { Header } from "@/components/header";
-import { Footer } from "@/components/footer";
-import { ScrollProgress } from "@/components/scroll-progress";
-import { AnimatedBackground } from "@/components/animated-background";
-import { PageTransition } from "@/components/page-transition";
+"use client"
 
+import { motion } from "framer-motion"
+import { Header } from "@/components/header"
+import { Footer } from "@/components/footer"
+import { ScrollProgress } from "@/components/scroll-progress"
+import { AnimatedBackground } from "@/components/animated-background"
+import { PageTransition } from "@/components/page-transition"
 
-const EmployersPage = () => {
+export default function EmployersPage() {
   return (
     <div className="min-h-screen bg-background">
       <ScrollProgress />
@@ -31,7 +30,7 @@ const EmployersPage = () => {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
             >
-              Content coming soon. Add employer information and resources here. <span className="text-blue-500">Arshad will complete this page.</span>
+              Content coming soon. Add employer information and resources here.
             </motion.p>
             <motion.div
               className="mt-8 p-8 border border-border rounded-lg bg-card"
@@ -40,20 +39,12 @@ const EmployersPage = () => {
               transition={{ duration: 0.6, delay: 0.6 }}
               whileHover={{ scale: 1.02 }}
             >
-              <p className="text-muted-foreground">
-                {" "}
-                <span className="text-5xl text-red-800">
-                  {" "}
-                  Liverpool 1-0 Real Madrid
-                </span>
-              </p>
+              <p className="text-muted-foreground">This page is ready for your employer dashboard and resources.</p>
             </motion.div>
           </div>
         </div>
       </PageTransition>
       <Footer />
     </div>
-  );
-};
-
-export default EmployersPage;
+  )
+}

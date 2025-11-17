@@ -1,9 +1,10 @@
 "use client"
 
 import Link from "next/link"
-import { Briefcase, Facebook, Twitter, Linkedin, Instagram } from "lucide-react"
+import { Facebook, Twitter, Linkedin, Instagram } from 'lucide-react'
 import { Button } from "@/components/ui/button"
 import { motion } from "framer-motion"
+import { Logo } from "./logo"
 
 export function Footer() {
   const containerVariants = {
@@ -36,14 +37,8 @@ export function Footer() {
           viewport={{ once: true, margin: "-100px" }}
         >
           <motion.div className="lg:col-span-2" variants={itemVariants}>
-            <Link href="/" className="flex items-center gap-2 mb-4">
-              <motion.div
-                className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center"
-                whileHover={{ rotate: 360 }}
-                transition={{ duration: 0.5 }}
-              >
-                <Briefcase className="w-5 h-5 text-primary-foreground" />
-              </motion.div>
+            <Link href="/" className="flex items-center gap-3 mb-4">
+              <Logo size={32} />
               <span className="text-xl font-bold text-foreground">SurreyHire</span>
             </Link>
             <p className="text-muted-foreground mb-4 leading-relaxed">

@@ -11,7 +11,7 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] })
 export const metadata: Metadata = {
   title: "SurreyHire - Find Your Dream Job",
   description: "Discover thousands of job opportunities from top companies. Your next career move starts here.",
-  generator: "v0.app",
+  generator: "Unmesh",
 }
 
 export default function RootLayout({
